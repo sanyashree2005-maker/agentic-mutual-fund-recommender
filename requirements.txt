@@ -1,0 +1,12 @@
+streamlit
+requests
+
+langgraph
+langchain
+langchain-groq
+langchain-chroma
+langchain-huggingface
+
+chromadb
+sentence-transformers
+torch
